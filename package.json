@@ -1,0 +1,32 @@
+{
+  "name": "camino-ninja-renderizado",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reto práctico de estrategias de renderizado en Next.js (CSR, SSR, SSG, ISR) — Chapter Frontend.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.2",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@vitejs/plugin-react": "^4.7.0",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "^15.1.0",
+    "fast-check": "^3.23.2",
+    "jsdom": "^29.1.1",
+    "typescript": "^5",
+    "vitest": "^2.1.9"
+  }
+}
